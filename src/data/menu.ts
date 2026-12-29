@@ -282,7 +282,8 @@ export const DRINKS: ProductItem[] = [
     category: 'bebidas',
     description: 'Garrafa 500 ml sem gás, bem gelada.',
     price: 4.0,
-    artwork: 'drink-agua',
+    image: '/src/assets/images/agua_mineral_1798514106411.jpg',
+    artwork: 'photo',
   },
   {
     id: 'drink-agua-gas',
@@ -290,7 +291,8 @@ export const DRINKS: ProductItem[] = [
     category: 'bebidas',
     description: 'Garrafa 500 ml refrescante com gás.',
     price: 5.0,
-    artwork: 'drink-agua-gas',
+    image: '/src/assets/images/agua_com_gas_1798514106773.jpg',
+    artwork: 'photo',
   },
   {
     id: 'drink-laranja',
@@ -298,7 +300,8 @@ export const DRINKS: ProductItem[] = [
     category: 'bebidas',
     description: 'Copo 300 ml natural, espremido na hora.',
     price: 8.0,
-    artwork: 'drink-laranja',
+    image: '/src/assets/images/suco_laranja_1798514107769.jpg',
+    artwork: 'photo',
   },
   {
     id: 'drink-refri',
@@ -306,7 +309,8 @@ export const DRINKS: ProductItem[] = [
     category: 'bebidas',
     description: 'Lata 350 ml gelada (consulte sabores).',
     price: 6.0,
-    artwork: 'drink-refri',
+    image: '/src/assets/images/refrigerante_lata_1798514107338.jpg',
+    artwork: 'photo',
   },
 ];
 
