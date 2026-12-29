@@ -1,0 +1,8 @@
+{
+  "name": "AÇAÍÊ — Cardápio Digital",
+  "description": "Cardápio digital moderno e interativo da açaiteria fictícia Açaíê. Monte seu açaí personalizado, escolha combinações especiais e finalize seu pedido pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
